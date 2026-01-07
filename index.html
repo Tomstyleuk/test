@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/imgs/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>glsl-school-2025-hw | 02</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300..700&family=Imbue:opsz,wght@10..100,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
+            <h1 class="logo">
+                <a href="/">Tomoya Takinami</a>
+            </h1>
+        </header>
+        <main>
+            <div class="fv">
+                <div class="fv_inner">
+                    <div class="fv__copy">
+                        <div class="fv__copy__txt __anima">
+                            <span class="fv__txt uppercase">Modern</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="fv__copy__txt __anima">
+                            <span class="fv__txt uppercase">thinking,</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="fv__copy__txt __anima">
+                            <span class="fv__txt uppercase">fearess,</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="fv__copy__txt __anima">
+                            <span class="fv__txt uppercase">original.</span>
+                            <span class="line"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section class="section s-list">
+                <div class="section_inner">
+                    <div class="list_wrapper">
+                        <ul class="list">
+                            <li data-index="0">Ocean View</li>
+                            <li data-index="1">Wonderland</li>
+                            <li data-index="2">Summer Island</li>
+                            <li data-index="3">Forest</li>
+                        </ul>
+                        <div class="list_img">
+                            <img src="./imgs/img1.jpg" alt="" width="400" height="500">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <canvas id="webgl"></canvas>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="script.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,365 @@
+@charset "utf-8";
+
+:root {
+    --white: #ffffff;
+    --black: #2d2d22;
+
+    /* Font */
+    --garamond: "Cormorant Garamond", serif;
+    --imbue: "Imbue", serif;
+
+    /* Font size */
+    --fs-lg: 8rem;
+    --fs-md: 4rem;
+    --fs-sm: 2.4rem;
+    --fs-xs: 1.6rem;
+    --fs-xxs: 1.4rem;
+
+    /* space */
+    --space-2xl: 20rem;
+    --space-xxl: 16rem;
+    --space-xl: 10rem;
+    --space-lg: 4rem;
+    --space-md: 3.2rem;
+    --space-sm: 2.4rem;
+    --space-xs: 1.6rem;
+    --space-xxs: 1rem;
+
+    --size-sm: 1023px;
+}
+
+html {
+    font-size: 10px;
+}
+
+html,
+body {
+    background: rgb(255, 252, 249);
+    color: var(--white);
+    font-weight: 400;
+    line-height: 1.25;
+    font-optical-sizing: auto;
+    width: 100%;
+    height: auto;
+    overflow-x: clip;
+    margin: 0;
+    padding: 0;
+    -webkit-text-size-adjust: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    line-break: strict;
+}
+
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+span,
+figure,
+ul,
+ol,
+li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    transition-property: background, opacity;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+/* Canvas を背景に配置 */
+#webgl {
+    position: fixed;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100vh;
+    z-index: 0;
+    margin: 0;
+    pointer-events: none;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 2rem 0 0 2rem;
+}
+
+.logo {
+    color: rgb(51, 51, 51);
+    font-family: var(--imbue);
+    font-size: 2rem;
+    line-height: 1;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+main {
+    padding-top: 4rem;
+}
+
+/*
+FV
+============================*/
+.fv {
+    width: 100%;
+    height: auto;
+    padding-block: 10rem;
+    padding-inline: 2.222vw;
+
+    h1 {
+        color: black;
+        font-size: 10rem;
+        text-align: center;
+    }
+}
+
+.fv__copy {}
+
+.fv__copy__txt {
+    width: max-content;
+    position: relative;
+    clip-path: inset(0 0 1rem 0);
+}
+
+.fv__txt {
+    color: rgb(27, 27, 27);
+    font-family: var(--garamond);
+    font-size: 9.7222222222vw;
+    line-height: 1;
+    position: relative;
+    transform: translateY(100%);
+    display: block;
+    will-change: transform;
+}
+
+.line {
+    display: block;
+    background: black;
+    position: absolute;
+    bottom: 1em;
+    left: 0;
+    width: 100%;
+    transform: scale(0, 1);
+    transform-origin: left;
+    height: 0.3em;
+    will-change: transform;
+}
+
+.fv__copy__txt:nth-child(2) {
+    margin-left: 20.4861111111vw;
+}
+
+.fv__copy__txt:nth-child(3) {
+    margin-left: 30.6944444444vw;
+}
+
+.fv__copy__txt:nth-child(4) {
+    margin-left: 40.8333333333vw;
+}
+
+
+
+.fv__img {
+    object-fit: cover;
+}
+
+.section {
+    width: 100%;
+
+    .section_inner {
+        width: 100%;
+        max-width: 112rem;
+        padding-inline: 4rem;
+        margin-inline: auto;
+    }
+}
+
+.sec_ttl {
+    color: black;
+    font-size: 10rem;
+    text-align: center;
+}
+
+
+/*
+List wrapper
+============================*/
+.s-list {
+    margin-block: 12rem 20rem;
+}
+
+.list_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12rem 8rem;
+
+    ul {
+        flex: 1;
+    }
+
+    li {
+        color: black;
+        font-family: var(--garamond);
+        font-size: 8rem;
+        font-weight: 500;
+        line-height: 1;
+        cursor: pointer;
+        width: max-content;
+
+        &:not(:first-of-type) {
+            margin-top: var(--space-xxs);
+        }
+    }
+
+    .list_img {
+        width: 40rem;
+        height: auto;
+
+        img {
+            width: 100%;
+            opacity: 0;
+        }
+    }
+}
+
+/*
+Slider wrapper
+============================*/
+.s-slider {
+    .section_inner {
+        padding-block: 10rem;
+        padding-inline: 0;
+    }
+}
+
+.slider__wrapper {
+    --base-w: 112rem;
+    overflow: hidden;
+    position: relative;
+
+    width: calc(100% - 60px);
+    box-sizing: border-box;
+    margin-inline: auto;
+}
+
+.slider {
+    width: calc(var(--base-w) * 6);
+
+    .slider__list {
+        --gap: 20px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        overflow-x: hidden;
+        transition: transform 0.6s ease-out;
+    }
+}
+
+.slide {
+    /* width: calc(var(--base-w) / 1 - var(--gap)); */
+    width: 40rem;
+
+    height: auto;
+    margin-right: var(--gap);
+    transition: opacity ease 0.4s;
+    opacity: 0.4;
+}
+
+.slide.isActive {
+    opacity: 1;
+}
+
+/* pagination */
+.pagination {
+    position: absolute;
+    bottom: -2rem;
+    right: 0;
+    left: 0;
+    margin-inline: auto;
+
+    ol {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        column-gap: 1rem;
+    }
+
+    .pagination__bullet {
+        cursor: pointer;
+        width: 1rem;
+        height: 1rem;
+        border: 1px solid lightgray;
+        border-radius: 50%;
+
+        button {
+            border: 0;
+            outline: none;
+            background: unset;
+            cursor: pointer;
+            padding: 0;
+
+            span {
+                clip: rect(1px, 1px, 1px, 1px);
+                position: absolute;
+                left: 0;
+                top: 0;
+                z-index: -99;
+                pointer-events: none;
+            }
+        }
+    }
+}
+
+.pagination__bullet.isActive {
+    background: blue;
+    border: solid 1px blue;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.nav__wrapper {
+    display: flex;
+    column-gap: 2rem;
+
+    .nav {}
+
+    .prev {}
+
+    .next {}
+
+    button {
+        border: 0;
+        outline: none;
+        background: unset;
+        cursor: pointer;
+        padding: 0;
+    }
+}
